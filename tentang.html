@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tentang Kami - Soto Sapi</title>
+
+<style>
+body { font-family: Arial; margin: 0; background: #fffdf8; line-height: 1.6; }
+
+/* Header & Navbar */
+header { background:#8B0000; padding:20px; color:white; text-align:center; }
+nav { background:#660000; text-align:center; padding:12px; }
+nav a { color:white; margin:0 18px; text-decoration:none; font-weight:bold; }
+nav a:hover { color:#ffe066; }
+
+/* HERO */
+.hero {
+  background-image: url(http://dayyamesin.com/wp-content/uploads/2020/01/SOTO-MADURA.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 45vh;
+  position: relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+}
+.hero::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.55);
+}
+.hero h1 {
+  position:relative;
+  font-size:2.2rem;
+}
+
+/* Container */
+.container {
+  max-width:1000px;
+  padding:25px;
+  margin:25px auto;
+  background:white;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 { color:#8B0000; margin-bottom:15px; }
+
+/* Section Box */
+.section-box {
+  background:#fff6e6;
+  padding:20px;
+  border-left:6px solid #8B0000;
+  margin-top:20px;
+  border-radius:8px;
+}
+
+/* Cards */
+.card-row {
+  display:flex;
+  flex-wrap:wrap;
+  gap:25px;
+  margin-top:20px;
+}
+.card {
+  flex:1;
+  min-width:260px;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+.card h3 { color:#8B0000; margin-bottom:10px; }
+
+/* Team Section */
+.team-box {
+  display:flex;
+  gap:25px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+.member {
+  flex:1;
+  min-width:260px;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  text-align:center;
+}
+.member img {
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  margin-bottom:10px;
+}
+
+/* Footer */
+footer {
+  background:#8B0000;
+  color:white;
+  text-align:center;
+  padding:12px;
+  margin-top:25px;
+}
+</style>
+</head>
+
+<body>
+
+<header><h1>Tentang Kami</h1></header>
+
+<nav>
+  <a href="index.html">Beranda</a>
+  <a href="tentang.html">Tentang</a>
+  <a href="berita.html">Berita</a>
+  <a href="kontak.html">Kontak</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Sejarah & Perjalanan Soto Sapi</h1>
+</div>
+
+<div class="container">
+
+  <h2>Sejarah Soto Sapi</h2>
+  <p>Soto Sapi kami bermula dari resep keluarga turun-temurun sejak tahun 1980-an. Resep ini diwariskan oleh 
+  almarhum Bapak Sumarno, seorang pecinta kuliner tradisional yang sangat menjaga cita rasa asli Nusantara. 
+  Dengan perpaduan rempah pilihan dan daging sapi segar, Soto Sapi kami menjadi favorit masyarakat lokal.</p>
+
+  <p>Seiring bertambahnya permintaan, usaha rumahan ini berkembang menjadi rumah makan yang dikenal luas 
+  berkat rasa gurih, kuah bening kaya rempah, serta kualitas bahan yang tidak pernah berubah dari dahulu 
+  hingga sekarang.</p>
+
+  <!-- VISI & MISI -->
+  <div class="section-box">
+    <h3>Visi Kami</h3>
+    <p>Menjadi restoran Soto Sapi terbaik di Indonesia dengan mempertahankan cita rasa tradisional.</p>
+  </div>
+
+  <div class="section-box">
+    <h3>Misi Kami</h3>
+    <ul>
+      <li>Menggunakan bahan segar setiap hari.</li>
+      <li>Menghadirkan pelayanan ramah dan cepat.</li>
+      <li>Mempertahankan keaslian resep tradisional.</li>
+      <li>Terus berinovasi tanpa menghilangkan ciri khas rasa.</li>
+    </ul>
+  </div>
+
+  <!-- KEUNGGULAN -->
+  <h2>Keunggulan Kami</h2>
+  <div class="card-row">
+    <div class="card">
+      <h3>Bahan Premium</h3>
+      <p>Daging sapi segar berkualitas tinggi langsung dari peternak lokal.</p>
+    </div>
+
+    <div class="card">
+      <h3>Rempah Asli Nusantara</h3>
+      <p>Kombinasi lebih dari 15 rempah pilihan menciptakan aroma dan rasa yang khas.</p>
+    </div>
+
+    <div class="card">
+      <h3>Kebersihan Terjamin</h3>
+      <p>Dapur selalu dijaga higienis sesuai standar kesehatan.</p>
+    </div>
+  </div>
+
+  <!-- TIM -->
+  <h2>Tim Kami</h2>
+  <div class="team-box">
+    <div class="member">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.b-gnb6cyz6_tzGsQ0t9SkwHaDt?pid=Api&P=0&h=220">
+      <h3>renata</h3>
+      <p><strong>Pemilik & Peracik Resep</strong></p>
+      <p>Pencipta formula kuah khas yang digunakan hingga sekarang.</p>
+    </div>
+
+    <div class="member">
+      <img src="https://asset.kompas.com/data/todaysphoto/foto/p_20170622-042902-14-chef.juna.atau.junior.rorimpandey.jpg">
+      <h3>Chef Juna</h3>
+      <p><strong>Kepala Koki</strong></p>
+      <p>Berpengalaman 15 tahun dalam kuliner tradisional.</p>
+    </div>
+  </div>
+
+  <!-- PROSES MASAK -->
+  <h2>Proses Memasak</h2>
+  <p>Daging sapi direbus selama berjam-jam hingga empuk, kemudian dipadukan dengan kuah bening yang 
+  diracik dari rempah pilihan tanpa bahan pengawet. Proses memasak dilakukan secara hati-hati untuk 
+  menjaga kualitas rasa.</p>
+
+  <!-- JAM OPERASIONAL -->
+  <div class="section-box">
+    <h3>Jam Operasional</h3>
+    <p>Setiap Hari: <strong>08:00 - 21:00 WIB</strong></p>
+  </div>
+
+</div>
+
+<footer>© 2025 Soto Sapi. Semua Hak Dilindungi.</footer>
+
+</body>
+</html>

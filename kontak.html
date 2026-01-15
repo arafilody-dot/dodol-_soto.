@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak - Soto Sapi</title>
+
+<style>
+body { font-family: Arial; margin: 0; background:#fffdf8; }
+header { background:#8B0000; padding:20px; color:white; text-align:center; }
+nav { background:#660000; padding:12px; text-align:center; }
+nav a { color:white; margin:0 18px; text-decoration:none; font-weight:bold; }
+nav a:hover { color:#ffe066; }
+
+.container {
+  max-width:900px; margin:25px auto; background:white; padding:25px;
+  border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+  width:100%; padding:10px; margin-top:8px; margin-bottom:15px;
+  border-radius:6px; border:1px solid #bbb;
+}
+
+button {
+  padding:10px 25px; background:#8B0000; color:white;
+  border:none; border-radius:5px; cursor:pointer; font-weight:bold;
+}
+button:hover { background:#660000; }
+
+/* Floating WhatsApp Button */
+.wa-floating {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25d366;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 35px;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.wa-floating:hover { background: #1ebe5a; }
+
+/* Instagram Button */
+.ig-btn {
+  margin-top: 10px;
+  display: inline-block;
+  background: #E1306C;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.ig-btn:hover { background:#c72a5e; }
+
+/* Google Maps Box */
+.map-box {
+  margin-top: 25px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+footer { background:#8B0000; color:white; text-align:center; padding:12px; margin-top:25px; }
+</style>
+
+<script>
+// FUNGSI KIRIM KE WA
+function kirimWA() {
+    let nama = document.getElementById('nama').value;
+    let email = document.getElementById('email').value;
+    let jumlah = document.getElementById('jumlah').value;
+    let pesan = document.getElementById('pesan').value;
+
+    if(nama === "" || email === "" || jumlah === "" || pesan === "") {
+        alert("Harap isi semua data!");
+        return;
+    }
+
+    let noWA = "6285692309125"; // nomor WA tujuan
+
+    let url = "https://wa.me/" + noWA + "?text=" +
+              "Halo, saya ingin memesan.%0A%0A" +
+              "*Nama:* " + nama + "%0A" +
+              "*Email:* " + email + "%0A" +
+              "*Jumlah Orderan:* " + jumlah + "%0A" +
+              "*Pesan:* " + pesan;
+
+    window.open(url, "_blank");
+}
+</script>
+
+</head>
+
+<body>
+
+<header><h1>Hubungi Kami</h1></header>
+
+<nav>
+  <a href="index.html">Beranda</a>
+  <a href="tentang.html">Tentang</a>
+  <a href="berita.html">Berita</a>
+  <a href="kontak.html">Kontak</a>
+</nav>
+
+<div class="container">
+
+  <h2>Formulir Kontak</h2>
+
+  <label>Nama Lengkap</label>
+  <input type="text" id="nama" placeholder="Masukkan nama Anda">
+
+  <label>Email</label>
+  <input type="email" id="email" placeholder="Masukkan email Anda">
+
+  <label>Jumlah Orderan</label>
+  <input type="number" id="jumlah" placeholder="Contoh: 2 porsi" min="1">
+
+  <label>Pesan</label>
+  <textarea rows="5" id="pesan" placeholder="Tulis pesan Anda"></textarea>
+
+  <button onclick="kirimWA()">Kirim ke WhatsApp</button>
+
+  <!-- INSTAGRAM BUTTON -->
+  <p style="margin-top:20px; font-weight:bold; color:#8B0000;">Atau hubungi kami lewat Instagram:</p>
+  <a href="https://instagram.com/rafii.rafiiii" class="ig-btn" target="_blank">📸 Instagram: @rafii.rafiiii</a>
+
+  <!-- GOOGLE MAPS -->
+  <h2 style="margin-top:30px; color:#8B0000;">Lokasi Kami</h2>
+  <div class="map-box">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.222505886343!2d110.7666753!3d-7.534600799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a146c4b9a258b%3A0x5027a76e35531e0!2sBlulukan%2C%20Colomadu%2C%20Karanganyar%20Regency%2C%20Central%20Java!5e0!3m2!1sid!2sid!4v1731576212345"
+      width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+
+</div>
+
+<!-- WA FLOATING BUTTON -->
+<a href="https://wa.me/6285692309125" class="wa-floating" target="_blank">📱</a>
+
+<footer>© 2025 Soto Sapi. Semua Hak Dilindungi.</footer>
+
+</body>
+</html>

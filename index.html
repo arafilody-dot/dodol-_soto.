@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda - Soto Sapi</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fffdf8;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background: #8B0000;
+      padding: 20px 40px;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      color: #ffeb3b;
+    }
+
+    /* HERO */
+    .hero {
+      background-image: url(https://images.tokopedia.net/img/JFrBQq/2023/6/23/98b75ed1-f289-4b51-969f-619c4f100010.jpg);
+      background-size: cover;
+      background-position: center;
+      height: 65vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.55);
+    }
+
+    .hero-content {
+      position: relative;
+      text-align: center;
+      max-width: 700px;
+    }
+
+    .hero-content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    .hero-content p {
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: #ffeb3b;
+      color: #8B0000;
+      padding: 10px 25px;
+      border-radius: 25px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    /* SECTION */
+    .section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .section h2 {
+      color: #8B0000;
+      margin-bottom: 20px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: white;
+      width: 300px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      color: #8B0000;
+      margin-bottom: 10px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #8B0000;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .hero-content h2 {
+        font-size: 2rem;
+      }
+
+      .card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Soto Sapi</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <h2>Soto Sapi Lezat & Gurih</h2>
+      <p>Nikmati hidangan hangat dengan cita rasa khas Nusantara, dibuat dari bahan berkualitas.</p>
+      <a href="#" class="btn">Pesan Sekarang</a>
+    </div>
+  </div>
+
+  <!-- SECTION -->
+  <div class="section">
+    <h2>Mengapa Memilih Soto Kami?</h2>
+    <p>Soto Sapi dibuat dengan rempah pilihan dan daging segar untuk memberikan pengalaman terbaik.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Bahan Segar</h3>
+        <p>Daging pilihan yang berkualitas dan bumbu terbaik.</p>
+      </div>
+
+      <div class="card">
+        <h3>Rasa Autentik</h3>
+        <p>Resep khas tradisional yang kaya rasa.</p>
+      </div>
+
+      <div class="card">
+        <h3>Harga Terjangkau</h3>
+        <p>Kualitas premium dengan harga bersahabat.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Soto Sapi - Cita Rasa Nusantara</p>
+  </footer>
+
+</body>
+</html>
